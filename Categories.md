@@ -1,4 +1,3 @@
-# Categories
 Categories are the first section for creating your data. Just like in the real game, categories are used to create the game board and allow the contestants to select answers. From the home screen, select the "Data" link from the navigation bar. This will take you to the data maintenance page, which will allow you to manage your categories and questions.
 
 Once a category exists, there will be a badge to the right of the category that shows the number of questions held within the category. This can be useful for see which categories need more information, and which are ready to be used.
